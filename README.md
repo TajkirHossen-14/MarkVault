@@ -335,7 +335,7 @@ IndexedDB — browser-local stores
 - **Tab consistency:** BroadcastChannel invalidation with storage-event fallback, not cloud synchronization.
 - **Offline:** versioned shell precache, local font/icon refresh and network-only external requests. A first successful online visit is required.
 
-Detailed maintenance guidance is consolidated in [IDE-AI-HANDOFF.md](IDE-AI-HANDOFF.md); separate architecture and test-report Markdown files are intentionally omitted.
+Detailed maintenance guidance is consolidated in [AI-HANDOFF.md](AI-HANDOFF.md); separate architecture and test-report Markdown files are intentionally omitted.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=835bf6&height=2&section=header"/>
 
