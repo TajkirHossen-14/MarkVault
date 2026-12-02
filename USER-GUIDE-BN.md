@@ -13,7 +13,7 @@ Repository URL ওয়েবসাইটে যুক্ত হয়েছে। �
 1. ওয়েবসাইটের Documentation → **Download source**, অথবা `dev/download.html` খুলুন।
 2. **Download complete source ZIP** চাপুন। এটি browser-এই ZIP তৈরি করে; কোনো upload/server processing নেই।
 3. `MarkVault-source.zip` extract করুন। ভিতরের `MarkVault` folder-টি VS Code/Cursor/আপনার IDE-তে খুলুন।
-4. প্রথমে `README.md` ও তার **Testing and Verification** section পড়ুন। IDE AI-কে `IDE-AI-HANDOFF.md` দিন।
+4. প্রথমে `README.md` ও তার **Testing and Verification** section পড়ুন। IDE AI-কে `AI-HANDOFF.md` দিন।
 
 **Source ZIP-এ আপনার saved bookmarks নেই।** Bookmarks নেওয়ার জন্য app → Settings → Import & export → JSON ব্যবহার করুন। এই JSON backup আলাদা করে রাখুন।
 
