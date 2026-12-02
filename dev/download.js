@@ -13,7 +13,7 @@ button.addEventListener('click',async()=>{
       files.push({name:'MarkVault/'+relative,data});complete++;progress.value=complete/manifest.files.length*100;log.textContent+=`Ready: ${relative}\n`;}}
     ));
     files.push({name:'MarkVault/.gitignore',data:new TextEncoder().encode('node_modules/\ndist/\n.DS_Store\n*.log\n')});
-    files.sort((a,b)=>a.name.localeCompare(b.name));const zip=createZip(files),url=URL.createObjectURL(zip),anchor=document.createElement('a');anchor.href=url;anchor.download='MarkVault-source.zip';anchor.click();setTimeout(()=>URL.revokeObjectURL(url),2000);status.textContent=`Ready: ${files.length} files, ${(zip.size/1024).toFixed(0)} KB. Extract the ZIP, then read USER-GUIDE-BN.md and IDE-AI-HANDOFF.md.`;
+    files.sort((a,b)=>a.name.localeCompare(b.name));const zip=createZip(files),url=URL.createObjectURL(zip),anchor=document.createElement('a');anchor.href=url;anchor.download='MarkVault-source.zip';anchor.click();setTimeout(()=>URL.revokeObjectURL(url),2000);status.textContent=`Ready: ${files.length} files, ${(zip.size/1024).toFixed(0)} KB. Extract the ZIP, then read USER-GUIDE-BN.md and AI-HANDOFF.md.`;
   }catch(error){controller.abort();status.textContent=`Download stopped: ${error.message}. No partial ZIP was created. Please retry.`;}finally{button.disabled=false;}
 });
 window.addEventListener('pagehide',()=>controller?.abort(),{once:true});
