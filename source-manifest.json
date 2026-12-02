@@ -3,7 +3,7 @@
   "version": "1.2.0",
   "files": [
     "index.html", "manifest.webmanifest", "sw.js", "source-manifest.json",
-    "README.md", "USER-GUIDE-BN.md", "IDE-AI-HANDOFF.md", "LICENSE", "brief.txt", "package.json", "jsconfig.json", "scripts/build.mjs",
+    "README.md", "USER-GUIDE-BN.md", "AI-HANDOFF.md", "LICENSE", "brief.txt", "package.json", "jsconfig.json", "scripts/build.mjs",
     "assets/fonts/Geist-OFL.txt", "assets/fonts/JetBrainsMono-OFL.txt", "assets/fonts/geist-latin.woff2", "assets/fonts/geist-latin-ext.woff2", "assets/fonts/jetbrains-mono-latin.woff2", "assets/fonts/jetbrains-mono-latin-ext.woff2", "assets/icons/logo.svg", "assets/icons/maskable.svg", "assets/readme/banner.svg",
     "css/tokens.css", "css/base.css", "css/components.css", "css/marketing.css", "css/app.css", "css/refinements.css",
     "js/theme.js", "js/main.js", "js/lib/constants.js",
