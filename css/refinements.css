@@ -32,7 +32,7 @@ body{background-image:radial-gradient(ellipse at 100% 0%,hsl(var(--secondary-acc
 .footer-bottom{font-size:12px;min-height:64px;padding-top:24px}
 .footer-source{display:inline-flex;align-items:center;gap:10px;font-size:12px;color:hsl(var(--muted-foreground))}
 .footer-source mv-icon{width:16px;height:16px}
-.marketing-menu{width:min(400px,calc(100% - 24px));padding:24px;display:none;flex-direction:column;overflow-y:auto;overscroll-behavior:contain}
+.marketing-menu{width:min(400px,calc(100% - 24px));max-width:none;margin:0 0 0 auto;padding:24px;display:none;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;border-width:0;border-inline-start-width:1px;box-shadow:-24px 0 64px hsl(var(--overlay))}
 .marketing-menu[open]{display:flex}
 .mobile-menu-header{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .mobile-menu-intro{font-size:12px;margin-top:16px}
@@ -74,12 +74,17 @@ body{background-image:radial-gradient(ellipse at 100% 0%,hsl(var(--secondary-acc
 @media(prefers-reduced-motion:no-preference){
  html:not([data-reduced-motion]) .app-shell{transition:grid-template-columns 220ms var(--ease)}
  html:not([data-reduced-motion]) .dialog[open]{animation:mv-dialog-enter 180ms var(--ease) both}
- html:not([data-reduced-motion]) .mobile-sheet[open]{animation:mv-sheet-enter 240ms var(--ease) both}
+ html:not([data-reduced-motion]) .mobile-sheet:not(.marketing-menu)[open]{animation:mv-sheet-enter 240ms var(--ease) both}
  html:not([data-reduced-motion]) .detail-sheet[open]{animation:mv-detail-enter 240ms var(--ease) both}
  html:not([data-reduced-motion]) .dialog[open]::backdrop{animation:mv-backdrop-enter 180ms var(--ease) both}
+ html:not([data-reduced-motion]) .marketing-menu[open]{animation:mv-menu-enter 320ms cubic-bezier(.32,.72,0,1) both}
+ html:not([data-reduced-motion]) .marketing-menu.is-closing{animation:mv-menu-exit 220ms cubic-bezier(.32,.72,0,1) both}
+ html:not([data-reduced-motion]) .marketing-menu[open]::backdrop{animation:mv-backdrop-enter 280ms var(--ease) both}
 }
 @keyframes mv-dialog-enter{from{opacity:0;transform:translateY(5px) scale(.985)}to{opacity:1;transform:none}}
 @keyframes mv-sheet-enter{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:none}}
+@keyframes mv-menu-enter{from{opacity:0;transform:translate3d(100%,0,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+@keyframes mv-menu-exit{from{opacity:1;transform:translate3d(0,0,0)}to{opacity:0;transform:translate3d(100%,0,0)}}
 @keyframes mv-detail-enter{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}
 @keyframes mv-backdrop-enter{from{opacity:0}to{opacity:1}}
 .app-heading h1{overflow-wrap:anywhere}
