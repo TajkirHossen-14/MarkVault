@@ -135,7 +135,6 @@ body{background-image:radial-gradient(ellipse at 100% 0%,hsl(var(--secondary-acc
 .command-item small{max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .shared-import{margin-top:24px}
 .form-hint{line-height:1.65}
-.dialog{scrollbar-width:thin}
 .dialog[open]{display:flex;flex-direction:column;overflow:hidden}
 .dialog>form{display:flex;flex-direction:column;flex:1 1 auto;min-height:0}
 .dialog-header{flex-shrink:0;align-items:center;gap:12px}
@@ -161,7 +160,7 @@ body{background-image:radial-gradient(ellipse at 100% 0%,hsl(var(--secondary-acc
 .command-clear{width:28px;min-width:28px;height:28px;border-radius:7px}
 .command-clear mv-icon{width:14px;height:14px}
 .command-field>kbd{font-size:9px;flex-shrink:0}
-.command-results{flex:1 1 auto;min-height:0;padding:2px 10px 10px;max-height:min(380px,calc(100dvh - 280px));overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.command-results{flex:1 1 auto;min-height:0;padding:2px 10px 10px;max-height:min(380px,calc(100dvh - 280px));overflow-y:auto;overscroll-behavior:contain}
 .command-group{margin:10px 10px 6px;font:10px var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:hsl(var(--subtle-foreground))}
 .command-item{width:100%;display:flex;align-items:center;gap:12px;padding:9px 10px;border-radius:10px;text-align:start;transition:background 140ms var(--ease)}
 .command-icon{width:34px;height:34px;display:grid;place-items:center;flex:0 0 auto;border:1px solid hsl(var(--border));border-radius:9px;background:hsl(var(--surface-2));color:hsl(var(--primary))}
